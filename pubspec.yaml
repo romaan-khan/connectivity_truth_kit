@@ -1,0 +1,13 @@
+name: connectivity_truth_kit
+description: "Tell real internet from captive-portal Wi-Fi in Dart and Flutter with timed probes, caching, and clear connectivity classification."
+version: 0.1.0
+homepage: https://github.com/romaan-khan/connectivity_truth_kit
+repository: https://github.com/romaan-khan/connectivity_truth_kit
+issue_tracker: https://github.com/romaan-khan/connectivity_truth_kit/issues
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+topics:
+  - network
+  - utilities
+dev_dependencies:
+  test: ^1.24.0
